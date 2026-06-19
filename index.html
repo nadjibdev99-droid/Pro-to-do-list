@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pro To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Pro To-Do</h1>
+        <p class="subtitle">Fast • Minimal • Delightful</p>
+      </div>
+    </div>
+    <div>
+      <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="controls">
+        <div class="input-area">
+          <input id="taskInput" type="text" placeholder="Add a new task and press Enter…" autocomplete="off" />
+          <button id="addBtn" class="btn primary">Add</button>
+        </div>
+
+        <div class="utility">
+          <div class="filters" role="tablist" aria-label="Filter tasks">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="active">Active</button>
+            <button class="chip" data-filter="completed">Completed</button>
+          </div>
+
+          <div class="search">
+            <input id="searchInput" type="text" placeholder="Search…" aria-label="Search tasks" />
+          </div>
+        </div>
+      </div>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+      <div class="footerbar">
+        <span id="itemsLeft">0 items</span>
+        <div class="footer-actions">
+          <button id="clearCompleted" class="btn ghost">Clear completed</button>
+          <button id="exportTasks" class="btn ghost">Export</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with ❤ — Local-first, no tracking.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
